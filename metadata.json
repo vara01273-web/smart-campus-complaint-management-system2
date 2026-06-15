@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus Complaint Management System",
+  "description": "A web-based platform for students to report campus issues and track their resolution status, and administrators to manage and resolve complaints efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
